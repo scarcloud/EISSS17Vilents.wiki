@@ -1,6 +1,6 @@
 # MS1
-Die Arbeitsphase bis zum ersten Projektmeilenstein hat als Aufgabe die Orientierung und Findung eines Nutzungsproblems. Dazu soll für eine ausgewählte Domäne zunächst Ein Exposé ausgearbeitet werden, welches kurz und knapp die Domäne, ihr Nutzungsproblem, einen Lösungsansatz sowie dessen gesellschaftlichen oder wirtschaftlichen Nutzen beschreibt.
-Anschließend wird ein Konzept ausgearbeitet, welches sich im Detail mit dem Ist-Zustand der Domäne und ihrer Stakeholder befasst, sowie einen Ausblick auf den Soll-Zustand ermöglicht.
+Die Arbeitsphase bis zum ersten Projektmeilenstein hat als Aufgabe die Orientierung und Findung eines Nutzungsproblems. Dazu soll für eine ausgewählte Domäne zunächst ein Exposé ausgearbeitet werden, welches kurz und knapp die Domäne, ihr Nutzungsproblem, einen Lösungsansatz sowie dessen gesellschaftlichen oder wirtschaftlichen Nutzen beschreibt.
+Anschließend wird ein [Konzept](http://www.github.com/scarcloud/EISSS17Vilents/wiki/Konzept) ausgearbeitet, welches sich im Detail mit dem Ist-Zustand der Domäne und ihrer Stakeholder befasst, sowie einen Ausblick auf den Soll-Zustand ermöglicht.
 Parallel zu den beiden Dokumenten wird ein Projektplan verfasst, der die spezifischen (Teil-)Aufgaben des Projektes festhält und deren geplanten und tatsächlichen Aufwand in industrie-standardisierten Zeiteinheiten (mind. 15 Minuten pro Einheit) dokumentiert. Der Projektplan wird über seine Abgabe am ersten Meilenstein hinaus kontinuierlich aktualisiert.
 Zu den Dokumenten wird auch ein minimalistischer Prototyp implementiert, welcher die Grundvorgaben des Projektes erfüllt, und eines der im Konzept angeführten Alleinstellungsmerkmale des Systems funktionell darstellt.
 
