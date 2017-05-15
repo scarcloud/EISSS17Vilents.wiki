@@ -1,2 +1,2 @@
 # Konzept
-Das Konzept ist ein Artefakt im Rahmen des [ersten Projektmeilensteins](github.com/scarcloud/EISSS17Vilents/wiki/MS1). Es enthält die detaillierte Analyse der ausgewählten Domäne im Ist-Zustand und einen Ausblick auf den Soll-Zustand.
+Das Konzept ist ein Artefakt im Rahmen des [ersten Projektmeilensteins](http://www.github.com/scarcloud/EISSS17Vilents/wiki/MS1). Es enthält die detaillierte Analyse der ausgewählten Domäne im Ist-Zustand und einen Ausblick auf den Soll-Zustand.
